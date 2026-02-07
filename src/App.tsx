@@ -152,12 +152,12 @@ const Solutions = () => {
 
 const Features = () => {
   const features = [
-    { icon: <Briefcase />, title: "Experience You Can Trust", desc: "A team deeply rooted in the aviation industry." },
-    { icon: <Globe />, title: "Global Reach, Local Focus", desc: "Serving clients worldwide with personalized strategies." },
-    { icon: <Users />, title: "User-Centric Solutions", desc: "Putting the needs of your passengers and crew first." },
-    { icon: <ShieldCheck />, title: "Industry-Leading Standards", desc: "Commitment to safety and regulatory compliance." },
-    { icon: <Lightbulb />, title: "Innovative Approach", desc: "Leveraging the latest tech for smarter operations." },
-    { icon: <Headphones />, title: "24/7 Client Support", desc: "Dedicated support team ready whenever you need us." },
+    { icon: <Briefcase />, title: "Experience You Can Trust", desc: "With decades of experience in the aviation sector, our team brings unparalleled insight and expertise to every project." },
+    { icon: <Globe />, title: "Global Reach, Local Focus", desc: "We’ve worked with clients across continents, offering global solutions with localized expertise." },
+    { icon: <Users />, title: "User-Centric Solutions", desc: "Every client’s needs are unique, and we tailor our services to meet the specific requirements of your business." },
+    { icon: <ShieldCheck />, title: "Industry-Leading Standards", desc: "Our team consists of seasoned professionals with deep expertise in aircraft management, licensing, training, and certification." },
+    { icon: <Lightbulb />, title: "Innovative Approach", desc: "We stay ahead of industry trends, leveraging the latest technology and best practices to provide innovative, forward-thinking solutions for our clients." },
+    { icon: <Headphones />, title: "24/7 Client Support", desc: "Our dedicated team is available around the clock to provide ongoing support, ensuring that any issues are swiftly addressed, and your operations run smoothly." },
   ];
 
   return (

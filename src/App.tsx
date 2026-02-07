@@ -1,4 +1,3 @@
-import React from 'react';
 import { 
   Plane, 
   Globe, 
@@ -8,7 +7,6 @@ import {
   Lightbulb, 
   Headphones, 
   ArrowRight, 
-  CheckCircle,
   Menu,
   X,
   User,
@@ -309,7 +307,7 @@ const Contact = () => {
                 <MessageSquare className="w-5 h-5 text-gray-400 absolute left-0 top-1 group-focus-within:text-[#F59E0B] transition-colors" />
                 <textarea 
                   id="message"
-                  rows="3"
+                  rows={5}
                   placeholder="Tell us about your project..." 
                   className="w-full pl-8 border-b-2 border-gray-200 py-1 text-slate-700 font-medium focus:outline-none focus:border-[#F59E0B] transition-all bg-transparent placeholder-gray-400 resize-none"
                 ></textarea>
